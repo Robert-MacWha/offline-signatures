@@ -1,0 +1,6 @@
+/target
+.direnv
+.envrc
+/signatures
+/usage
+signatures.rkyv.zst
